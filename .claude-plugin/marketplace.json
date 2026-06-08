@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "shin1624-work",
+  "description": "会社PC用に切り出したコンテキスト管理プラグイン (context)。/context:create /prime /update を提供。",
+  "owner": {
+    "name": "shin1624"
+  },
+  "plugins": [
+    {
+      "name": "context",
+      "source": "./plugins/context",
+      "version": "0.1.0",
+      "description": "プロジェクトの永続コンテキストを `.claude/context/` に確立・更新・読込するプラグイン。/context:create で 9 種のベースライン context ファイル（progress / project-structure / tech-context / system-patterns / product-context / project-brief / project-overview / project-vision / project-style-guide）を生成、/context:update でセッション終了時に git 差分・依存変更・Issue 状況を検出して surgical に差分反映、/context:prime で新規セッションに優先度順（Essential→Current State→Deep Context）でロードする。frontmatter に実時刻を刻む datetime ルールを同梱。"
+    }
+  ]
+}

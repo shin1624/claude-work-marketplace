@@ -1,0 +1,8 @@
+{
+  "name": "context",
+  "description": "プロジェクトの永続コンテキストを `.claude/context/` に確立・更新・読込するプラグイン。/context:create で 9 種のベースライン context ファイルを生成、/context:update でセッション終了時に差分反映、/context:prime で新規セッションに優先度順でロードする。frontmatter に実時刻を刻む datetime ルールを同梱。",
+  "version": "0.1.0",
+  "author": {
+    "name": "shin1624"
+  }
+}
